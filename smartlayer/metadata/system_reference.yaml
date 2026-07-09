@@ -1,0 +1,23 @@
+# System reference configuration
+_meta:
+  schema_module: ndslive.schema.system.v2024_09.types.api
+  schema_type: NdsSystemToken
+
+mapId:
+  uuid:
+    - 78
+    - 193
+    - 127
+    - 161
+    - 102
+    - 193
+    - 82
+    - 54
+    - 132
+    - 133
+    - 99
+    - 222
+    - 244
+    - 225
+    - 155
+    - 206

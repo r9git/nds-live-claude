@@ -1,0 +1,23 @@
+# Registry metadata
+_meta:
+  schema_module: ndslive.schema.smart.v2024_11.metadata.api
+  schema_type: SmartLayerRegistryMetadata
+
+smartLayerType: SMART_LAYER_TILE
+
+dataContents:
+  coveredRoadTypes: [{form: ANY}]
+  vehicleSpecifications: []
+  geopoliticalView:
+    iso3166Codes:
+      - isoCountryCode: XXX
+
+layerDescriptors: # TODO: adapt layer descriptors
+  - name: "CHANGE_ME"
+    version: "CHANGE_ME"
+    minVersion: "CHANGE_ME"
+    target: "CHANGE_ME"
+
+capabilities:
+  tileServiceCapabilities: GET_LAYER_BY_TILE_ID
+supportedLevels: [13] # TODO: adapt supported levels

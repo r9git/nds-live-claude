@@ -1,0 +1,22 @@
+# Smart Layer Header Template for Tile <TILE_ID>
+# This file defines the header information for a smart layer tile
+_meta:
+  schema_module: ndslive.schema.smart.v2024_11.types.api
+  schema_type: SmartLayerHeader
+
+numDataLayers: 1 # TODO: adapt number of data layers
+availableLayers: # TODO: adapt DataLayerIds for available layers
+  - 123
+layerLifetime: # TODO: adapt layer lifetime
+  - lifetime: STATIC 
+    layerLifetimeInfo:
+      versionId: 1 
+packagingDetails: # TODO: adapt packaging details
+  - signatureId: 0 
+    compressionType: 0 
+    encryptionType: 0 
+    encryptionKeyId: null 
+    deltaEncodingDetails:
+      deltaEncodingType: 0
+      sourceVersion: null
+legalInformation: "Copyright 2024, NDS Association" # TODO: adapt legal information

@@ -1,0 +1,12 @@
+# Spatial extent definition
+_meta:
+  schema_module: ndslive.schema.core.v2024_11.geometry.api
+  schema_type: SpatialExtentList
+extents: # TODO: adapt spatial extent
+  - boundingBox:
+      southWestPosition:
+        longitude: 132644864
+        latitude: 572522496
+      northEastPosition:
+        longitude: 132907007
+        latitude: 572784639

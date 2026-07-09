@@ -1,0 +1,21 @@
+# Service definition
+_meta:
+  schema_module: ndslive.schema.smart.v2024_11.metadata.api
+  schema_type: SmartLayerDefinition
+  transformation_module: ndslive.yaml.zs_yaml_ext.transformations
+
+layerDefinitions:
+
+  - dataLayerId: 123 # TODO: adapt dataLayerId
+    lifetime: STATIC
+    isCustomExtension: false
+    layerDescriptor:
+      name: CHANGE_ME
+      version: 'CHANGE_ME'
+      minVersion: 'CHANGE_ME'
+      target: CHANGE_ME
+    name: CHANGE_ME
+    contentType: FEATURE
+    layerMetadata:
+      _f: include_extern
+      _a: "_layer_metadata.yaml" # TODO: adapt path to data layer metadata file

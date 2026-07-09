@@ -1,0 +1,8 @@
+# Module definition
+_meta:
+  schema_module: ndslive.schema.system.v2024_09.types.api
+  schema_type: ModuleDefinition
+
+name: SMART
+version: '2024.11'
+minVersion: '2024.09'

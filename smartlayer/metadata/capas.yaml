@@ -1,0 +1,6 @@
+# Capabilities configuration
+_meta:
+  schema_module: ndslive.schema.smart.v2024_11.metadata.api
+  schema_type: TileServiceCapabilitiesResponse
+
+capabilities: GET_LAYER_BY_TILE_ID

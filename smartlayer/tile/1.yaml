@@ -1,0 +1,17 @@
+# Smart Layer Tile Template for Tile 1
+# This file defines the smart layer content for a specific tile
+_meta:
+  schema_module: ndslive.schema.smart.v2024_11.tile.api
+  schema_type: SmartLayerTile
+  transformation_module: ndslive.yaml.zs_yaml_ext.transformations
+
+tileId: 1
+header:
+  _f: insert_yaml
+  _a: "../header/1.yaml" # TODO: adapt header file
+layers:
+  - hasSignature: false
+    signature: null
+    layer:
+      _f: include_extern
+      _a: "../../datalayer/<layer_name>/<layer_version>/1.yaml" # TODO: adapt data file

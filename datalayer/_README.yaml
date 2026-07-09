@@ -1,0 +1,31 @@
+# Data Layer Directory Structure and Usage Guide
+# =============================================
+#
+# This directory contains data layer definitions for your NDS.Live map.
+# Each data layer represents different aspects of map data (lanes, geometry, etc.)
+#
+# DIRECTORY STRUCTURE:
+# -------------------
+# datalayer/
+# ├── <layer_name>/                    # Layer type (e.g., lanelayer, lanegeometrylayer)
+# │   └── <version>/                   # Version identifier (e.g., 2024.03)
+# │       ├── <tile_id>.yaml          # Tile-specific data
+# │       └── ...                     # Additional tiles
+#
+# EXAMPLE STRUCTURE:
+# -----------------
+# datalayer/
+# ├── lanelayer/
+# │   └── 2024.03/
+# │       ├── 560493054.yaml
+# │       └── 560493055.yaml
+# └── lanegeometrylayer/
+#     └── 2024.03/
+#         ├── 560493054.yaml
+#         └── 560493055.yaml
+#
+#
+# NOTES:
+# ------
+# - Files starting with '_' (like this one) are ignored during processing
+# - Tile IDs must match those defined in your smartlayer tiles

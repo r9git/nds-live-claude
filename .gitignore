@@ -1,0 +1,4 @@
+build/
+*.ndslive
+__pycache__/
+*.pyc

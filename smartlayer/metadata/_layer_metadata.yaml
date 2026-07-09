@@ -1,0 +1,173 @@
+# Example of a layer metadata structure.
+# 
+# Make a copy of this file and modify it to fit your needs. Then remove the _ from the filename
+# and store like `<datalayer_name>_metadata.yaml`.
+# Link this file into `service_definition.yaml` by using the `_f: include_extern` directive.
+
+
+###### EXAMPLE: Road Layer Metadata ######
+
+_meta:
+  schema_module: ndslive.schema.road.v2024_09.metadata.api
+  schema_type: FeatureLayerMetadata
+
+layerType: ROADS_INTERSECTIONS
+
+includedRoadTypes:
+- form: NORMAL
+  characteristics:
+  - URBAN
+  - BRIDGE
+  - TUNNEL
+- form: DUAL_CARRIAGEWAY
+  characteristics:
+  - MOTORWAY
+  - BRIDGE
+  - TUNNEL
+- form: RAMP
+  characteristics: null
+
+coveredVehicleSpecifications: []
+
+#############
+
+###### EXAMPLE: Road Geometry Layer Metadata ######
+# _meta:
+#   schema_module: ndslive.schema.road.v2024_09.metadata.api
+#   schema_type: GeometryLayerMetadata
+#
+# layerType: ROAD_GEOMETRY
+
+#############
+
+###### EXAMPLE: Road Rules Layer Metadata ######
+# _meta:
+#   schema_module: ndslive.schema.rules.v2024_09.metadata.api
+#   schema_type: RoadRulesLayerMetadata
+#
+# content: ROAD_RANGE_MAPS
+# roadRangeAttributeMetadata:
+#   availableAttributes:
+#   - SPEED_LIMIT_METRIC
+#   availableProperties: []
+#   availableConditions:
+#     conditionTypeCode:
+#     - WEATHER
+# roadPositionAttributeMetadata: null
+# transitionAttributeMetadata: null
+#
+# coveredRoadTypes:
+# - form: NORMAL
+#   characteristics:
+#   - URBAN
+#   - BRIDGE
+#   - TUNNEL
+# - form: DUAL_CARRIAGEWAY
+#   characteristics:
+#   - MOTORWAY
+#   - BRIDGE
+#   - TUNNEL
+# - form: RAMP
+#   characteristics: null
+#
+# availableLanguages: null
+# coveredVehicleSpecifications: []
+# isoRevisionLanguages: null
+
+#############
+
+###### EXAMPLE: Lane Characteristics Layer Metadata ######
+# _meta:
+#   schema_module: ndslive.schema.characteristics.v2024_03.metadata.api
+#   schema_type: LaneCharacteristicsLayerMetadata
+# 
+# content: '101 /* partial match: LANE_RANGE_MAPS | LANE_POSITION_MAPS */'
+# laneRangeAttributeMetadata:
+#   availableAttributes:
+#   - HAS_STREET_LIGHTS
+#   - FUNCTIONAL_ROAD_CLASS
+#   - LANE_TYPE
+#   - PHYSICAL_WIDTH_METRIC
+#   - LANE_WIDTH_STATE
+#   - PEDESTRIAN_CROSSING
+#   - SHARED_ROAD_SURFACE_WITH_PEDESTRIANS
+#   availableProperties: []
+#   availableConditions:
+#     conditionTypeCode: []
+# lanePositionAttributeMetadata:
+#   availableAttributes:
+#   - STOP_LINE
+#   availableProperties: []
+#   availableConditions:
+#     conditionTypeCode: []
+# coveredLaneTypes:
+# - functionalLaneType: NORMAL_LANE
+#   accessLaneType: 0
+#   roadType:
+#     form: NORMAL
+#     characteristics:
+#     - MOTORWAY
+# - functionalLaneType: EXIT_LANE
+#   accessLaneType: 0
+#   roadType:
+#     form: NORMAL
+#     characteristics:
+#     - MOTORWAY
+# - functionalLaneType: ENTRY_LANE
+#   accessLaneType: 0
+#   roadType:
+#     form: NORMAL
+#     characteristics:
+#     - MOTORWAY
+# - functionalLaneType: NORMAL_LANE
+#   accessLaneType: 0
+#   roadType:
+#     form: NORMAL
+#     characteristics:
+#     - URBAN
+# - functionalLaneType: NORMAL_LANE
+#   accessLaneType: DRIVABLE_SHOULDER_LANE
+#   roadType:
+#     form: NORMAL
+#     characteristics:
+#     - URBAN
+# - functionalLaneType: EXIT_LANE
+#   accessLaneType: 0
+#   roadType:
+#     form: NORMAL
+#     characteristics:
+#     - URBAN
+# - functionalLaneType: ENTRY_LANE
+#   accessLaneType: 0
+#   roadType:
+#     form: NORMAL
+#     characteristics:
+#     - URBAN
+# - functionalLaneType: NORMAL_LANE
+#   accessLaneType: 0
+#   roadType:
+#     form: NORMAL
+#     characteristics:
+#     - TUNNEL
+# - functionalLaneType: NORMAL_LANE
+#   accessLaneType: 0
+#   roadType:
+#     form: NORMAL
+#     characteristics:
+#     - BRIDGE
+# - functionalLaneType: NORMAL_LANE
+#   accessLaneType: BUS_LANE
+#   roadType:
+#     form: NORMAL
+#     characteristics:
+#     - BRIDGE
+# - functionalLaneType: NORMAL_LANE
+#   accessLaneType: DRIVABLE_SHOULDER_LANE
+#   roadType:
+#     form: NORMAL
+#     characteristics:
+#     - MOTORWAY
+# roadLocationProviderDetails: null
+#
+#############
+
